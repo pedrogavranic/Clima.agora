@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="theme-color" content="#f4f8ff">
+	<title>Clima agora</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="app-shell">
+		<header class="topbar">
+			<a class="brand" href="#" aria-label="Clima agora">
+				<span class="brand-mark" aria-hidden="true"><span></span></span>
+				<span>clima<span class="brand-dot">.</span>agora</span>
+			</a>
+			<div class="updated" id="updated">Atualizado agora</div>
+		</header>
+
+		<main>
+			<section class="intro">
+				<p class="eyebrow">Previsão para onde você está</p>
+				<h1>Que tempo faz lá fora?</h1>
+				<form class="search" id="search-form">
+					<span class="search-icon" aria-hidden="true">⌕</span>
+					<label class="sr-only" for="city-input">Buscar cidade</label>
+					<input id="city-input" type="search" placeholder="Buscar cidade..." autocomplete="off">
+					<button type="submit">Buscar</button>
+				</form>
+				<div class="utility-row">
+					<button type="button" class="secondary-button utility-button" id="use-location">Usar minha localização</button>
+					<button type="button" class="secondary-button utility-button" id="toggle-units" aria-label="Alternar unidades de temperatura">°C</button>
+					<button type="button" class="secondary-button utility-button" id="toggle-theme" aria-label="Alternar tema do app">Tema</button>
+					<button type="button" class="secondary-button utility-button" id="copy-summary">Copiar resumo</button>
+				</div>
+				<div class="quick-cities" id="quick-cities" aria-label="Cidades rápidas">
+					<button type="button" class="quick-city" data-city="São Paulo">São Paulo</button>
+					<button type="button" class="quick-city" data-city="Rio de Janeiro">Rio</button>
+					<button type="button" class="quick-city" data-city="Lisboa">Lisboa</button>
+					<button type="button" class="quick-city" data-city="Nova York">Nova York</button>
+				</div>
+				<div class="api-panel">
+					<label for="api-key-input">OpenWeather API key</label>
+					<div class="api-input-row">
+						<input id="api-key-input" type="password" placeholder="Cole sua chave da API..." autocomplete="off">
+						<div class="api-actions">
+							<button type="button" class="secondary-button" id="toggle-api-visibility" aria-label="Mostrar ou ocultar chave da API">Mostrar</button>
+							<button type="button" class="secondary-button" id="clear-api-key">Limpar</button>
+							<button type="button" class="secondary-button" id="use-demo">Demo</button>
+						</div>
+					</div>
+				</div>
+				<p class="status" id="status" role="status">Digite uma cidade para consultar a previsão.</p>
+			</section>
+
+			<section class="weather-grid" aria-live="polite">
+				<article class="current-card">
+					<div class="card-heading">
+						<div>
+							<p class="label">Agora</p>
+								<h2 id="location">São Paulo</h2>
+						</div>
+						<span class="location-pin" aria-hidden="true">⌖</span>
+					</div>
+					<div class="current-main">
+						<div class="weather-orb" id="current-icon" aria-hidden="true">☀</div>
+						<div class="temperature"><span id="temperature">24</span><sup>°C</sup></div>
+						<div class="condition"><strong id="condition">Ensolarado</strong><span id="feels-like">Sensação de 25°</span></div>
+					</div>
+					<div class="metrics">
+						<div><span class="metric-icon">◒</span><span>Umidade</span><strong id="humidity">61%</strong></div>
+						<div><span class="metric-icon">↝</span><span>Vento</span><strong id="wind">14 km/h</strong></div>
+						<div><span class="metric-icon">◌</span><span>Visibilidade</span><strong id="visibility">10 km</strong></div>
+					</div>
+				</article>
+
+				<article class="sun-card">
+					<div class="card-heading"><div><p class="label">Ciclo solar</p><h2>Hoje</h2></div><span class="sun-symbol">◐</span></div>
+					<div class="sun-path"><span class="sunrise">☼</span><div class="path-line"><i></i><b></b></div><span class="sunset">◒</span></div>
+					<div class="sun-times"><div><span>Nascer do sol</span><strong id="sunrise">06:18</strong></div><div><span>Pôr do sol</span><strong id="sunset">17:48</strong></div></div>
+				</article>
+			</section>
+
+			<section class="forecast-section">
+				<div class="section-title"><div><p class="eyebrow">Próximos dias</p><h2>Previsão semanal</h2></div><span class="unit">°C</span></div>
+				<div class="forecast-list" id="forecast-list"></div>
+			</section>
+		</main>
+		<footer><span>Dados meteorológicos por OpenWeatherMap</span><span class="footer-mark">Feito para olhar o céu <b>✦</b></span></footer>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
