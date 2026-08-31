@@ -69,13 +69,13 @@ Além disso, o sistema conta com geolocalização automática, alternância de t
 
 ### Tela Inicial
 
-<img width="100%" src="./assets/preview-home.png">
+<img width="1600" height="760" alt="WhatsApp Image 2026-08-31 at 13 16 30" src="https://github.com/user-attachments/assets/c24f78e5-9173-4b94-bdf9-6d80975bb9d4" />
+
 
 ### Consulta Climática
 
-<img width="100%" src="./assets/preview-weather.png">
+<img width="1241" height="880" alt="WhatsApp Image 2026-08-31 at 13 52 40" src="https://github.com/user-attachments/assets/55a16abb-93f2-4644-93d7-a0e6646b68ec" />
 
-> Adicione as imagens acima dentro de uma pasta chamada **assets** para que apareçam automaticamente no GitHub.
 
 ---
 
