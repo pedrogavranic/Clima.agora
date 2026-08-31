@@ -1,127 +1,219 @@
 📖 Sobre o Projeto
 
-O Clima Agora é uma aplicação web desenvolvida para fornecer informações meteorológicas de forma rápida, intuitiva e visualmente agradável. Integrada à API OpenWeatherMap, a plataforma permite pesquisar cidades do mundo todo e visualizar dados climáticos atualizados em tempo real.
+# 🌤️ Clima Agora
 
-O projeto foi desenvolvido com foco em experiência do usuário (UX), design moderno e consumo de APIs REST utilizando JavaScript puro.
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
+  <img src="https://img.shields.io/badge/OpenWeatherMap-FFB400?style=for-the-badge&logo=openweathermap&logoColor=white">
+</p>
 
-✨ Funcionalidades
-🔍 Consulta de cidades
-Busca de qualquer cidade do mundo.
-Sugestões rápidas de cidades populares.
-Atualização instantânea dos dados climáticos.
-📍 Geolocalização
-Consulta automática do clima da localização atual do usuário.
-🌡️ Dados Meteorológicos
-Temperatura atual.
-Sensação térmica.
-Umidade do ar.
-Velocidade do vento.
-Visibilidade.
-Condição climática atual.
-☀️ Ciclo Solar
-Horário do nascer do sol.
-Horário do pôr do sol.
-Visualização gráfica do ciclo solar.
-📅 Previsão Semanal
-Exibição da previsão dos próximos dias.
-Temperaturas mínimas e máximas.
-🎨 Personalização
-Alternância de tema.
-Alternância entre Celsius e Fahrenheit.
-Interface dinâmica baseada nas condições climáticas.
-📋 Recursos Extras
-Copiar resumo climático.
-Modo demonstração.
-Armazenamento da chave da API.
-Interface totalmente responsiva.
-📸 Demonstração
-<img width="1600" height="760" alt="WhatsApp Image 2026-08-31 at 13 16 30" src="https://github.com/user-attachments/assets/bb1afe1c-646b-4b39-9f37-dc4f2bb999fa" />
-<img width="1241" height="880" alt="WhatsApp Image 2026-08-31 at 13 52 40" src="https://github.com/user-attachments/assets/7af555a8-7df8-4b5e-a669-2f85cb6d3504" />
-🛠️ Tecnologias Utilizadas
-Front-end
-HTML5
-CSS3
-JavaScript ES6+
-API
-OpenWeatherMap API
-Recursos
-Fetch API
-Geolocation API
-LocalStorage
-Design
-DM Sans
-Space Grotesk
-Layout Responsivo
-📂 Estrutura do Projeto
+<p align="center">
+  <strong>Aplicação web moderna para previsão do tempo em tempo real.</strong>
+</p>
+
+---
+
+## 📖 Sobre o Projeto
+
+O **Clima Agora** é uma aplicação web desenvolvida para consultar informações meteorológicas em tempo real utilizando a API OpenWeatherMap.
+
+A plataforma oferece uma experiência intuitiva e moderna, permitindo pesquisar cidades, visualizar dados climáticos detalhados, acompanhar o ciclo solar e consultar previsões para os próximos dias.
+
+Além disso, o sistema conta com geolocalização automática, alternância de temas, mudança de unidades de temperatura e interface responsiva para diferentes dispositivos.
+
+---
+
+## ✨ Funcionalidades
+
+### 🔍 Pesquisa Inteligente
+- Busca de cidades em tempo real
+- Cidades rápidas pré-configuradas
+- Atualização instantânea dos dados
+
+### 📍 Geolocalização
+- Consulta automática da localização do usuário
+- Exibição do clima local
+
+### 🌡️ Informações Climáticas
+- Temperatura atual
+- Sensação térmica
+- Umidade do ar
+- Velocidade do vento
+- Visibilidade
+- Condição climática
+
+### ☀️ Ciclo Solar
+- Horário do nascer do sol
+- Horário do pôr do sol
+- Visualização gráfica do percurso solar
+
+### 📅 Previsão Semanal
+- Temperaturas futuras
+- Resumo climático dos próximos dias
+
+### 🎨 Personalização
+- Alternância entre °C e °F
+- Troca de tema
+- Interface adaptável ao clima
+
+### 📋 Recursos Extras
+- Copiar resumo da previsão
+- Modo demonstração
+- Armazenamento da chave da API
+
+---
+
+## 📸 Preview
+
+### Tela Inicial
+
+<img width="100%" src="./assets/preview-home.png">
+
+### Consulta Climática
+
+<img width="100%" src="./assets/preview-weather.png">
+
+> Adicione as imagens acima dentro de uma pasta chamada **assets** para que apareçam automaticamente no GitHub.
+
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+### Front-End
+- HTML5
+- CSS3
+- JavaScript ES6+
+
+### APIs
+- OpenWeatherMap API
+- Geolocation API
+
+### Recursos
+- Fetch API
+- LocalStorage
+
+### Design
+- DM Sans
+- Space Grotesk
+
+---
+
+## 📂 Estrutura do Projeto
+
+```bash
 Clima.agora/
 │
 ├── index.html
 ├── style.css
 ├── script.js
+│
 ├── assets/
-│   ├── icons/
-│   └── images/
+│   ├── preview-home.png
+│   └── preview-weather.png
 │
 └── README.md
-🚀 Como Executar o Projeto
-1. Clone o repositório
+```
+
+---
+
+## 🚀 Como Executar
+
+### Clone o repositório
+
+```bash
 git clone https://github.com/pedrogavranic/Clima.agora.git
-2. Acesse a pasta
+```
+
+### Entre na pasta
+
+```bash
 cd Clima.agora
-3. Abra o projeto
+```
 
-Basta abrir o arquivo:
+### Execute
 
+Abra o arquivo:
+
+```bash
 index.html
+```
 
-ou utilizar a extensão Live Server no VS Code.
+ou utilize a extensão **Live Server** no VS Code.
 
-🔑 Configuração da API
-Crie uma conta no OpenWeatherMap.
-Gere uma API Key gratuita.
-Cole a chave no campo da aplicação.
+---
+
+## 🔑 Configurando a API
+
+1. Crie uma conta no OpenWeatherMap.
+2. Gere uma API Key gratuita.
+3. Cole a chave no campo indicado dentro da aplicação.
 
 Ou configure diretamente no JavaScript:
 
+```javascript
 const API_KEY = "SUA_CHAVE_AQUI";
-📱 Responsividade
+```
 
-O sistema foi desenvolvido para funcionar em:
+---
 
-💻 Desktop
-📱 Smartphones
-📟 Tablets
-🎯 Objetivos de Aprendizado
+## 📱 Responsividade
 
-Este projeto foi criado para praticar:
+O projeto foi desenvolvido para funcionar em:
 
-Consumo de APIs REST
-Manipulação do DOM
-JavaScript Assíncrono
-Responsividade
-UX/UI
-Estruturação de Projetos Front-End
-Boas práticas de desenvolvimento web
-🔮 Melhorias Futuras
- Previsão horária
- Favoritos
- Múltiplos idiomas
- Modo escuro avançado
- PWA (Progressive Web App)
- Histórico de pesquisas
- Alertas meteorológicos
- Mapa climático interativo
-👨‍💻 Autor
-João Pedro Rodrigues
+- 💻 Desktop
+- 📱 Smartphones
+- 📟 Tablets
+
+---
+
+## 🎯 Objetivos do Projeto
+
+Este projeto foi criado para praticar e demonstrar conhecimentos em:
+
+- Consumo de APIs REST
+- JavaScript Moderno
+- Manipulação do DOM
+- Programação Assíncrona
+- Design Responsivo
+- UX/UI
+- Desenvolvimento Front-End
+
+---
+
+## 🔮 Melhorias Futuras
+
+- [ ] Previsão horária
+- [ ] Favoritar cidades
+- [ ] Histórico de pesquisas
+- [ ] Múltiplos idiomas
+- [ ] PWA
+- [ ] Alertas meteorológicos
+- [ ] Mapa climático interativo
+
+---
+
+## 👨‍💻 Autor
+
+### João Pedro Rodrigues
 
 🎓 Estudante de Sistemas de Informação
-💻 Dados/MYSQL/Pyhton/back-end/front-end
+
 📍 São Paulo - SP
 
-GitHub
+🔗 GitHub: https://github.com/pedrogavranic
 
-pedrogavranic GitHub
+---
 
-📄 Licença
+## 📄 Licença
 
-Este projeto foi desenvolvido para fins educacionais, acadêmicos e de portfólio.
+Este projeto foi desenvolvido para fins acadêmicos, educacionais e de portfólio.
+
+---
+
+<div align="center">
+
+⭐ Se gostou do projeto, considere deixar uma estrela no repositório.
+
+</div>
